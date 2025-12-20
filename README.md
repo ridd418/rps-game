@@ -1,47 +1,84 @@
-# 📌 Rock–Paper–Scissors Game 🪨📄✂️
+# Rock–Paper–Scissors Game 🪨📄✂️
 
-## 📸 Screenshots
-
-(Add a screenshot or GIF here when it looks good — super pro move 🔥)
-
-## 🚀 Demo
-
-[Live Demo](https://yourusername.github.io/project-name/)
-
-## 📄 Description
-A simple web based rock, paper, scissors game using HTML, CSS and JavaScript.
-
-## ✨ Core Features
-
-* Three buttons: Rock, Paper, Scissors
-
-* Computer makes random choice
-
-* Compare player vs. computer → show winner
-
-* Display running score (Player vs. Computer)
-
-    **Stretch Goals**
-
-    - Reset button
-
-    - First-to-5 wins → declare overall winner
-
-## 🛠️ Tech Stack
-
-* HTML
-* CSS
-* JavaScript
-
-## 📂 Setup
-
-1. Clone the repo
-
-   ```bash
-   git clone https://github.com/ridd418/rps-game.git
-   ```
-2. Open `index.html` in your browser.
+## Overview
+A modern, web-based Rock–Paper–Scissors game built with **HTML, CSS, and JavaScript**.  
+This project demonstrates clean separation of concerns, modular JavaScript using ES modules, and a responsive, accessible UI. The game is designed as a "first to 5 points wins" challenge.
 
 ---
 
+## 🎯 Features
+
+- **Interactive Gameplay:** Choose between Rock, Paper, or Scissors.  
+- **Computer Opponent:** Randomized computer choices for fair gameplay.  
+- **Round Results:** Displays round winner with emoji feedback.  
+- **Score Tracking:** Dynamic, running score for player and computer.  
+- **Game Over Logic:** First to reach 5 points triggers a game-over screen.  
+- **Reset Functionality:** Reset the game and play again.  
+- **Accessibility:** ARIA live regions announce results for screen readers.  
+- **Responsive Design:** Works on desktop and mobile devices.  
+
+---
+
+## 🖥️ Demo
+
+Check out the live demo: [Live Demo](https://ridd418.github.io/rps-game/)
+
+---
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3 (with responsive and modern styling)
+- JavaScript (ES6 modules)
+
+---
+
+## 📂 Installation
+
+1. Clone the repository:
+
+    ```bash
+    git clone https://github.com/ridd418/rps-game.git
+    ```
+
+2. Install `Docker` and `Docker Compose` if not alreay installed
+
+3. Deploy using docker (from the project folder):
+
+    ```bash
+    docker compose up -d
+    ```
+
+4. Open `http://localhost:4000/` in your browser.
+
+That's it!
+
+Tip: You can chnage the host `port` map in the the `compose.yaml` to what ever you like.
+
+Example:
+
+```yaml
+    ports:
+      - "<your port here>:80"
+```
+
+**Clean up:**
+
+```bash
+docker compose down
+```
+
+---
+
+## 📸 Screenshots
+
+![screenshot](media/screenshot.png)
+
+---
+
+## 📝 License
+
+This project is licensed under the **MIT License**. See [LICENSE](LICENSE) for details.
+
+---
 
