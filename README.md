@@ -21,7 +21,10 @@ This project demonstrates clean separation of concerns, modular JavaScript using
 
 ## 🖥️ Demo
 
-Check out the live demo: [Live Demo](https://ridd418.github.io/rps-game/)
+Check out the live demo:
+<a href="https://ridd418.github.io/rps-game/src" target="_blank" rel="noopener noreferrer">
+  Live Demo
+</a>
 
 ---
 
