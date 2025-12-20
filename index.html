@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>RPS Game Demo</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main App -->
+    <div class="container">
+
+        <header>
+            <h1>Rock Paper Scissors</h1>
+            <p class="subtitle">First to reach 5 points wins!</p>
+        </header>
+
+        <main>
+
+            <section class="arena" aria-label="Game Arena">
+                <div class="namecard small-fonts">
+                    <span>You 🫵</span>
+                    <span>Computer 🤖</span>
+                </div>
+                <div class="arena-ground">
+                    <div id="you" aria-live="polite"></div>
+                    <div id="vs"><strong>VS</strong></div>
+                    <div id="computer" aria-live="polite"></div>
+                </div>
+                <div class="round-winner" aria-live="polite">Round goes to: <span id="winner"></span></div>
+            </section>
+
+            <section class="score-card" id="score-card" aria-label="Score">
+                <p>Score:</p>
+                <div class="small-fonts" id="score-card-inner">
+                </div>
+            </section>
+
+            <!-- choose-hands and reset -->
+            <section id="click-domain">
+
+                <div id="choose-hand" class="choose-hand" aria-label="Choose Your Hand">
+                    <p>Choose your hand:</p>
+                    <ul id="button-rack">
+                        <li><button id="rock">🪨 Rock</button></li>
+                        <li><button id="paper">📄 Paper</button></li>
+                        <li><button id="scissors">✂️ Scissors</button></li>
+                    </ul>
+                </div>
+
+                <div id="score-reset" class="score-reset hidden" aria-live="polite">
+                    <p id="final-winner-msg"></p>
+                    <button id="reset">🔄 Play Again</button>
+                </div>
+                
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Footnotes -->
+    <footer>
+        <p>RPS Game Demo &mdash; Built for concept showcase</p>
+        <p>&copy; 2025 Ridd418 &#124; <a href="https://github.com/ridd418/rps-game" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    </footer>
+
+    <!-- Importmap -->
+    <script type="importmap"> 
+        {
+            "imports": {
+                "rps-engine": "./modules/rps-engine.js"
+            }
+        }
+    </script>
+
+    <!-- JavaScript -->
+    <script src="script.js" type="module" defer></script>
+
+</body>
+</html>

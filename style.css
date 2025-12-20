@@ -1,0 +1,147 @@
+/* Reset & base styles */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f7fa;
+  color: #2e3a59;
+  text-align: center;
+}
+
+a {
+  color: #6c63ff;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* App container */
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+  padding: 1rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+header h1 {
+  font-weight: 600;
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+header .subtitle {
+  font-weight: 400;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Arena */
+.arena {
+  margin-top: 1rem;
+  padding: 0.25rem;
+  background: #f0f4ff;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.namecard {
+  display: flex;
+  justify-content: space-around;
+  gap: 50%;
+
+}
+
+.small-fonts {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.arena-ground {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+/* VS text */
+#vs {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+#you, #computer {
+  font-size: 2rem;
+  padding: 1rem;
+}
+
+.round-winner {
+  margin: 0.5rem 0;
+  font-weight: 500;
+}
+
+/* Score card */
+.score-card {
+  margin-top: 1rem;
+  font-weight: 500;
+  color: #4b5563;
+}
+
+/* Hand buttons */
+.choose-hand p, .score-reset p {
+  margin: 0.5rem 0;
+  font-weight: 500;
+}
+
+#button-rack {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  list-style: none;
+}
+  
+button {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  background-color: #6c63ff;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+button:hover {
+  background-color: #534edc;
+}
+
+/* Score reset section */
+#score-reset {
+  margin-top: 1rem;
+}
+
+/* Footer */
+footer {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+/* Utily class to dynamicaly hide sections */
+.hidden {
+  display: none;
+}
