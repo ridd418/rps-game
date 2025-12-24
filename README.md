@@ -1,4 +1,4 @@
-# Rock–Paper–Scissors Game 🪨📄✂️
+# Rock Paper Scissors Game 🪨📄✂️
 
 ## Overview
 A modern, web-based Rock–Paper–Scissors game built with **HTML, CSS, and JavaScript**.  
@@ -22,7 +22,7 @@ This project demonstrates clean separation of concerns, modular JavaScript using
 ## 🖥️ Demo
 
 Check out the live demo:
-<a href="https://ridd418.github.io/rps-game/src" target="_blank" rel="noopener noreferrer">
+<a href="https://ridd418.github.io/rps-game/" target="_blank" rel="noopener noreferrer">
   Live Demo
 </a>
 
@@ -42,9 +42,10 @@ Check out the live demo:
 
     ```bash
     git clone https://github.com/ridd418/rps-game.git
+    cd rps-game
     ```
 
-2. Install `Docker` and `Docker Compose` if not alreay installed
+2. Install `Docker` and `Docker Compose` if not already installed
 
 3. Deploy using docker (from the project folder):
 
@@ -56,7 +57,7 @@ Check out the live demo:
 
 That's it!
 
-Tip: You can chnage the host `port` map in the the `compose.yaml` to what ever you like.
+Tip: You can change the host `port` map in the the `compose.yaml` to what ever you like.
 
 Example:
 
